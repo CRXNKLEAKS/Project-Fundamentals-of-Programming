@@ -1,0 +1,12 @@
+# Compilados
+*.exe
+*.o
+Cafeteria/cafeteria
+
+# Datos generados por el programa
+Cafeteria/data/*.bak
+Cafeteria/data/*.tmp
+Cafeteria/data/*.csv
+
+# Configuración personal de VS Code
+.vscode/settings.json
