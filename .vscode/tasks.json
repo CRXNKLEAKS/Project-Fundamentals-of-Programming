@@ -4,7 +4,7 @@
     {
       "label": "Compilar cafeteria",
       "type": "shell",
-      "command": "g++ -std=c++17 -Wall -Wextra src/*.cpp -o cafeteria",
+      "command": "g++ -std=c++17 -g -Wall -Wextra src/*.cpp -o cafeteria.exe",
       "options": { "cwd": "${workspaceFolder}/Cafeteria" },
       "group": { "kind": "build", "isDefault": true },
       "problemMatcher": ["$gcc"]

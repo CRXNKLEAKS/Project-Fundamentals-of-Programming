@@ -1,7 +1,7 @@
-1|Café en grano|kg|12.5|5|Distribuidora Café Altura
-2|Leche entera|litros|30|20|Lácteos del Valle
+1|Café en grano|kg|10|5|Distribuidora Café Altura
+2|Leche entera|litros|42|20|Lácteos del Valle
 3|Azúcar|kg|5.8|5|Abarrotes La Central
-4|Vasos 12 oz|piezas|450|200|Desechables Pachuca
+4|Vasos 12 oz|piezas|420|200|Desechables Pachuca
 5|Tapas 12 oz|piezas|0|200|Desechables Pachuca
 6|Jarabe de vainilla|litros|1.1|1|Distribuidora Café Altura
 7|Chocolate en polvo|kg|3.2|2|Abarrotes La Central

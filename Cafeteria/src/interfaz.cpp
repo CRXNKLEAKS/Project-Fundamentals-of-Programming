@@ -9,6 +9,7 @@
 #include <cstdlib>
 #include <iostream>
 #include <sstream>
+#include <string> 
 
 using namespace std;
 
@@ -254,10 +255,10 @@ string barraNivel(const Insumo& insumo) {
 // =====================================================================
 //  Lectura segura
 // =====================================================================
-string pedirLinea(const string& pregunta) {
+string   pedirLinea(const string& pregunta) {
     cout << "  " << cian(dibujo().flecha) << " " << pregunta << ": " << flush;
     string linea;
-    if (!getline(cin, linea)) {
+    if (!std::getline(cin, linea)) {
         terminarPorEntradaCerrada();  // evita el ciclo infinito con Ctrl+Z
     }
     return recortar(linea);
