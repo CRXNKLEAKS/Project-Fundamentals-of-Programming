@@ -54,6 +54,11 @@ Cafeteria/
 En cualquier pregunta se puede escribir **x** para cancelar.
 Los datos se guardan después de cada cambio.
 
+## Diagrama de flujo
+
+El diagrama del recorrido principal y de las opciones de los submenús está en [Cafeteria/docs/diagrama_flujo.md](./Cafeteria/docs/diagrama_flujo.md).
+Para verlo en VS Code, abre ese archivo y usa **Ctrl + Shift + V** para la vista previa de Markdown. Si Mermaid aparece como texto, instala la extensión **Markdown Preview Mermaid Support**.
+
 ## Estados del stock
 
 | Estado | Condición |
